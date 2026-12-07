@@ -1,0 +1,6 @@
+.env
+logs/
+notices.txt
+__pycache__/
+*.pyc
+.venv/
